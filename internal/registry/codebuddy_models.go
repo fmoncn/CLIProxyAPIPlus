@@ -386,6 +386,32 @@ func GetCodeBuddyDomesticModels() []*ModelInfo {
 			SupportedEndpoints:  []string{"/chat/completions"},
 			Thinking: &ThinkingSupport{Levels: []string{"minimal", "low", "medium", "high", "xhigh"}},
 		},
+		{
+			ID:                  "minimax-m4",
+			Object:              "model",
+			Created:             now,
+			OwnedBy:             "tencent",
+			Type:                "codebuddy",
+			DisplayName:         "MiniMax-M4",
+			Description:         "MiniMax-M4 via CodeBuddy",
+			ContextLength:       1000000,
+			MaxCompletionTokens: 128000,
+			SupportedEndpoints:  []string{"/chat/completions"},
+			Thinking: &ThinkingSupport{Levels: []string{"minimal", "low", "medium", "high", "xhigh"}},
+		},
+		{
+			ID:                  "step-5",
+			Object:              "model",
+			Created:             now,
+			OwnedBy:             "tencent",
+			Type:                "codebuddy",
+			DisplayName:         "Step-5",
+			Description:         "Step-5 via CodeBuddy",
+			ContextLength:       1000000,
+			MaxCompletionTokens: 64000,
+			SupportedEndpoints:  []string{"/chat/completions"},
+			Thinking: &ThinkingSupport{Levels: []string{"minimal", "low", "medium", "high", "xhigh"}},
+		},
 	}
 }
 
